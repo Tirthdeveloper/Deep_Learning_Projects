@@ -71,10 +71,6 @@ For a production sentiment analysis service, **GRU (`units=64`)** is recommended
 
 ---
 
-## Video
-
-- **Recorded Explanation (Face + Screen):** `DL_PR5_YourName_GRID.mp4`
-- **Video Link:** `[Paste your Google Drive / Unlisted YouTube link here]`
 
 ---
 
