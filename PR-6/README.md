@@ -120,7 +120,3 @@ Evaluated `distilbert-base-uncased-finetuned-sst-2-english` on 200 shuffled IMDB
 ```
 
 ---
-
-## Video
-
-- **Video Walkthrough (5–10 min, Face PiP + Screen):** `[Paste your Google Drive or YouTube Unlisted link here after uploading DL_PR6_YourName_GRID.mp4]`
