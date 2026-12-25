@@ -63,8 +63,3 @@ A self-contained collection of five practical Deep Learning and Computer Vision 
    ```bash
    python -m jupyter nbconvert --to notebook --execute --inplace DeepLearning_Practical_Exam_SetC.ipynb
    ```
-
-## Video Walkthrough
-
-- **Recorded Video (Face + Screen):** `PASTE_YOUR_GOOGLE_DRIVE_OR_YOUTUBE_UNLISTED_LINK_HERE`
-  - Filename convention: `Practical_Exam_YourName_GRID.mp4`
