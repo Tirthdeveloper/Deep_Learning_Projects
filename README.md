@@ -521,12 +521,4 @@ Overall, the project provides a practical understanding of building, training, r
 
 ---
 
-## 👨‍💻 Author
-
-**Tirth Patel**
-
-### Technologies
-
-`Python` `TensorFlow` `Keras` `Scikit-learn` `Pandas` `NumPy` `Matplotlib` `Seaborn` `Deep Learning`
-
 ---
