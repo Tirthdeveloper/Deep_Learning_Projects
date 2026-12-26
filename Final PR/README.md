@@ -1,5 +1,7 @@
 # Deep Learning Practical Exam — Set C (`deep-learning-practical-exam-set-c`)
 
+## VIDEO Link : "https://drive.google.com/file/d/1r7PgNHa6yRs0-DQiJRo7zO_j1wThXF2V/view?usp=sharing"
+
 A self-contained collection of five practical Deep Learning and Computer Vision mini-projects built in a single reproducible Jupyter Notebook (`DeepLearning_Practical_Exam_SetC.ipynb`).
 
 ## Steps Covered
